@@ -1,0 +1,162 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #333;
+    font-weight: 600;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.table {
+    margin-top: 20px;
+}
+
+.table thead th {
+    background-color: #343a40;
+    color: white;
+    border: none;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+.rating-stars {
+    min-width: 120px;
+}
+
+.btn-sm {
+    margin: 0 2px;
+}
+
+.modal-header {
+    background-color: #007bff;
+    color: white;
+    border-bottom: none;
+}
+
+.modal-header .btn-close {
+    background-color: white;
+}
+
+.modal-footer {
+    border-top: none;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #555;
+}
+
+/* Raty star customization */
+.rating-stars img, #starRating img {
+    margin: 0 2px;
+    cursor: pointer;
+}
+
+.rating-stars img:hover {
+    transform: scale(1.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .table {
+        font-size: 14px;
+    }
+    
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+    }
+}
+
+/* Animation for table updates */
+@keyframes highlight {
+    0% { background-color: #fff3cd; }
+    100% { background-color: transparent; }
+}
+
+.table tr.highlight {
+    animation: highlight 2s ease-in-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Font Awesome Star Ratings */
+.star-rating {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.star-rating i {
+    margin: 0 1px;
+    font-size: 1.1rem;
+}
+
+.rating-stars {
+    cursor: pointer;
+    min-width: 120px;
+}
+
+/* Rating Modal Stars */
+#starRating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+#starRating .rating-star {
+    font-size: 30px !important;
+    margin: 0 5px;
+    transition: transform 0.2s;
+}
+
+#starRating .rating-star:hover {
+    transform: scale(1.2);
+}
+
+/* Half star support */
+.fa-star-half-alt {
+    color: #ffc107;
+}
+
+/* Text rating display */
+.rating-stars small {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-left: 5px;
+}
